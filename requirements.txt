@@ -1,0 +1,29 @@
+# Backend - FastAPI
+fastapi
+uvicorn[standard]
+openai
+chromadb
+pydantic
+python-multipart
+
+# TTS & STT
+pyttsx3
+speechrecognition
+
+# Frontend + Audio Recording
+streamlit
+sounddevice
+soundfile
+numpy
+requests
+
+streamlit
+openai
+chromadb
+langchain
+tiktoken
+pydantic
+pyttsx3
+speechrecognition
+sounddevice
+soundfile

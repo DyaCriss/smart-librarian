@@ -1,0 +1,155 @@
+{
+  "The Brothers Karamazov": {
+    "author": "Fyodor Dostoevsky",
+    "genre": [
+      "Ficțiune Filosofică",
+      "Ficțiune Psihologică",
+      "Literatură Rusă"
+    ],
+    "themes": [
+      "credință",
+      "moralitate",
+      "liber arbitru",
+      "vinovăție",
+      "familie"
+    ],
+    "short": "O explorare profundă a credinței, îndoielii și moralității în viețile a trei frați.",
+    "full": "Romanul explorează conflictul dintre credință și necredință prin viețile a trei frați: Alyosha, devotat religiei, Ivan, intelectual rațional, și Dmitri, pasional și zbuciumat. În centrul intrigii se află crima tatălui lor și procesul pentru uciderea acestuia. Opera lui Dostoievski este o meditație profundă asupra vinovăției, iubirii, libertății și răului uman."
+  },
+  "The Hobbit": {
+    "author": "J.R.R. Tolkien",
+    "genre": [
+      "Fantezie",
+      "Aventură",
+      "Literatură pentru copii"
+    ],
+    "themes": [
+      "aventură",
+      "curaj",
+      "prietenie",
+      "evoluție personală",
+      "magie"
+    ],
+    "short": "Bilbo Baggins pornește într-o aventură neașteptată pentru a ajuta piticii să-și recupereze comoara.",
+    "full": "Bilbo Baggins, un hobbit liniștit, este luat prin surprindere când este invitat într-o misiune de a recupera comoara piticilor păzită de dragonul Smaug. În această călătorie plină de primejdii și descoperiri, Bilbo își descoperă curajul și resursele interioare. Povestea este plină de creaturi fantastice, momente tensionate și prietenii neașteptate."
+  },
+  "Pride and Prejudice": {
+    "author": "Jane Austen",
+    "genre": [
+      "Romantic",
+      "Ficțiune Clasică",
+      "Comentariu Social"
+    ],
+    "themes": [
+      "iubire",
+      "clasă socială",
+      "mândrie",
+      "prejudecată",
+      "maturizare"
+    ],
+    "short": "Elizabeth Bennet și Mr. Darcy depășesc mândria și prejudecățile pentru a descoperi dragostea adevărată.",
+    "full": "Elizabeth Bennet și Mr. Darcy navighează prin neînțelegeri și prejudecăți sociale în Anglia secolului al XIX-lea. Jane Austen creează o poveste despre dragoste, clasă socială și dezvoltare personală. Romanul evidențiază cum prima impresie poate fi greșită și cum iubirea adevărată implică maturitate și empatie."
+  },
+  "Crime and Punishment": {
+    "author": "Fyodor Dostoevsky",
+    "genre": [
+      "Ficțiune Psihologică",
+      "Ficțiune Filosofică",
+      "Literatură Rusă"
+    ],
+    "themes": [
+      "vinovăție",
+      "mântuire",
+      "moralitate",
+      "justiție",
+      "sărăcie"
+    ],
+    "short": "Un student sărac comite o crimă pe care o consideră justificată, dar este copleșit de vinovăție.",
+    "full": "Raskolnikov, un student sărac din Sankt Petersburg, comite o crimă crezând că poate schimba lumea și că este deasupra moralității comune. Pe măsură ce vinovăția îl macină, începe o luptă internă intensă care îl conduce spre căință și posibilă mântuire. Romanul este o explorare psihologică profundă a conștiinței umane și a sensului justiției."
+  },
+  "The Stranger": {
+    "author": "Albert Camus",
+    "genre": [
+      "Ficțiune Filosofică",
+      "Existențialism",
+      "Absurdism"
+    ],
+    "themes": [
+      "absurd",
+      "indiferență",
+      "moarte",
+      "libertate",
+      "societate"
+    ],
+    "short": "Meursault este indiferent față de convențiile sociale, chiar și după o crimă aparent fără motiv.",
+    "full": "Camus explorează ideea absurdului prin Meursault, un personaj apatic care trăiește fără emoții convenționale și fără sens. După ce comite o crimă aparent fără motiv, Meursault este condamnat nu doar pentru fapta sa, ci pentru indiferența lui față de viață. Romanul este o reflecție asupra sensului existenței și libertății în fața morții inevitabile."
+  },
+  "Kafka on the Shore": {
+    "author": "Haruki Murakami",
+    "genre": [
+      "Realism Magic",
+      "Ficțiune Filosofică",
+      "Fantezie"
+    ],
+    "themes": [
+      "destin",
+      "conștiință",
+      "identitate",
+      "memorie",
+      "dualitate"
+    ],
+    "short": "Două povești paralele: un băiat fuge de acasă, un bătrân vorbește cu pisici.",
+    "full": "Murakami construiește un univers oniric unde realitatea se contopește cu subconștientul. Kafka Tamura fuge de acasă pentru a-și găsi identitatea, iar Nakata, un bătrân cu abilități misterioase, pornește într-o călătorie metafizică. Romanul este o meditație poetică despre soartă, memorie și dualitatea existenței."
+  },
+  "The Master and Margarita": {
+    "author": "Mikhail Bulgakov",
+    "genre": [
+      "Satiră",
+      "Realism Magic",
+      "Ficțiune Politică"
+    ],
+    "themes": [
+      "adevăr",
+      "libertate",
+      "bine vs rău",
+      "artă",
+      "sacrificiu"
+    ],
+    "short": "Diavolul vizitează Moscova sovietică, expunând ipocrizia și oferind mântuire unui scriitor căzut.",
+    "full": "Bulgakov combină realismul socialist cu fantasticul, prezentând o poveste în care Diavolul (Woland) ajunge în Moscova și provoacă haos. În paralel, un scriitor persecutat și iubita lui, Margarita, luptă pentru dragoste și adevăr. Romanul este o satiră asupra regimului sovietic, dar și o alegorie profundă despre suferință, artă și mântuire."
+  },
+  "Siddhartha": {
+    "author": "Hermann Hesse",
+    "genre": [
+      "Ficțiune Filosofică",
+      "Ficțiune Spirituală",
+      "Bildungsroman"
+    ],
+    "themes": [
+      "iluminare",
+      "descoperire de sine",
+      "spiritualitate",
+      "dualitate",
+      "pace interioară"
+    ],
+    "short": "Siddhartha pornește într-o călătorie de autocunoaștere și iluminare spirituală în India antică.",
+    "full": "Inspirat de viața lui Buddha, romanul urmărește călătoria spirituală a lui Siddhartha, care renunță la bogăție și dogmă pentru a găsi iluminarea. Întâlnirile cu înțelepți, negustori și curtezane îl învață că adevărata înțelepciune vine din experiență directă, nu din învățăturile altora. Este o meditație profundă asupra sinelui și ciclului vieții."
+  },
+  "Thus Spoke Zarathustra": {
+    "author": "Friedrich Nietzsche",
+    "genre": [
+      "Filosofie",
+      "Alegorie",
+      "Literatură Germană"
+    ],
+    "themes": [
+      "voința de putere",
+      "eternul întoarcere",
+      "Übermensch",
+      "nihilism",
+      "adevăr"
+    ],
+    "short": "Zarathustra proclamă idei ca Übermensch și întoarcerea eternă într-un roman filosofic simbolic.",
+    "full": "Nietzsche scrie sub forma unui poem filosofic alegoric în care Zarathustra, un înțelept solitar, coboară din munți pentru a împărtăși învățăturile sale despre viață, moralitate și putere. Lucrarea propune idei fundamentale precum eternul întoarcere și depășirea valorilor tradiționale. Este un manifest pentru auto-depășire și o viață trăită conștient și liber."
+  }
+}
